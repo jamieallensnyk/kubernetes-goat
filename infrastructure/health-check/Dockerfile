@@ -1,4 +1,4 @@
-FROM node:slim
+FROM node:26.15.1-trixie-slim
 LABEL MAINTAINER "Madhu Akula" INFO="Kubernetes Goat"
 
 WORKDIR /app
